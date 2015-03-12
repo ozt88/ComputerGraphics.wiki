@@ -3,7 +3,7 @@ Model Transformation + Lighting + Viewing Transformation  + Projection Transform
 
 # Model Transformation
 모델링된 3d객체는 물체마다 고유의 좌표(Local Coordinate)를 가지고 있다.  
-만들고자 하는 월드(World Coordinate)에 그 물체를 3차원 변환하여 배치하는 것.  
+만들고자 하는 월드(World Coordinate)에 그 물체를 3차원 변환하여 배치하여 씬을 구성하는 것.  
 
 ### 3차원 변환
 기본 변환 : translation, rotation, scaling (이하 TRS)   
@@ -14,4 +14,24 @@ Model Transformation + Lighting + Viewing Transformation  + Projection Transform
 하나의 행렬로 TRS하기 위해서   
 모든 변환을 TRS로 표현하여 일관적인 변환  
 
+#Viewing Transformation
+시점을 정의하고, 시점에 맞게 좌표계를 변환한다. 
+
+### 시점 정의(중요)
+1. Eye Position(눈의 위치, 초점) 설정
+2. Look at Point(바라보는 점) 설정
+3. Look at Point - Eye Position = View Vector
+4. Up Direction(Vector) 설정 : 카메라의 수직 위를 가리키는 벡터  
+5. Up Direction X View Vector(외적) 하여 나머지 기저벡터 설정
+6. Eye Position의 위치를 중심으로, x축, y축 벡터를 기저로하는 View Plane 설정
+
+### 시점에 맞게 World Coordinate 변환
+시점이 정의되고 나면, World Coordinate의 원점(기저벡터)를 시점으로 변환하는 단계.   
+
+1. 시점의 위치(cop)를 World Coordinate의 원점으로 이동시킨다.   
+2. 일반적으로 시야의 축(시선)을 -z축(왼손계의 경우)으로 변환한다.   
+
+위 단계를 거쳐 변환된 좌표계가 Viewing Coordinate이다.  
+이것은 Projection Transformation의 계산을 간단히 하기위해 필요한 좌표계이다.  
+따라서 Viewing Transformation도 Projection에 포함시키는 책도 많이 있다.  
 
