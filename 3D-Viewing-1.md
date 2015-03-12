@@ -22,8 +22,8 @@ Model Transformation + Lighting + Viewing Transformation  + Projection Transform
 2. Look at Point(바라보는 점) 설정
 3. Look at Point - Eye Position = View Vector
 4. Up Direction(Vector) 설정 : 카메라의 수직 위를 가리키는 벡터  
-5. Up Direction X View Vector(외적) 하여 나머지 기저벡터 설정
-6. Eye Position의 위치를 중심으로, x축, y축 벡터를 기저로하는 View Plain 설정
+5. Up Direction X View Vector(외적) 하여 나오는 벡터와 Up Direction으로 View Plain 설정
+6. Eye Position의 위치를 중심으로 View Plain 이동
 
 ### 시점에 맞게 World Coordinate 변환
 시점이 정의되고 나면, World Coordinate의 원점(기저벡터)를 시점으로 변환하는 단계.   
