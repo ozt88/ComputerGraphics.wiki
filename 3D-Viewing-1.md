@@ -55,6 +55,8 @@ ex : 주변색 처리
 
 * Light Intensity Function   
 Local Illumination Model에서 한 정점의 색을 구하는 함수   
-1. Ambient : 
-2. Diffuse : 
-3. Specular :
+  0. 용어   
+N (노멀 벡터), L(빛의 입사 벡터), R(빛의 반사 벡터), V (View Vector), K(상수), I(빛의 색상)
+  1. Ambient : 
+  2. Diffuse : 
+  3. Specular :
