@@ -53,4 +53,8 @@ ex : 주변색 처리
 빛, 물체, 시점간의 연관만 고려하여 계산하는 모델  
 연산속도가 빨라서, 실시간 렌더링 가능 but 그림자도 없다.  
 
-*Light Intensity Function  
+* Light Intensity Function   
+Local Illumination Model에서 한 정점의 색을 구하는 함수   
+1. Ambient : 
+2. Diffuse : 
+3. Specular :
