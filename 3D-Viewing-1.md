@@ -46,8 +46,11 @@ Model Transformation + Lighting + Viewing Transformation  + Projection Transform
 ### Illumination Model
 어떻게 빛이 물체와 상호작용하는지를 출력하는 것
 * Global Illumination Model  
-빛과 물체와 연관된 물체들의 모든 상관관계 포함하여 계산하는 모델  
+빛, 물체, 연관된 물체들의 모든 상관관계 포함하여 계산하는 모델  
 ex : 주변색 처리
 
 * Local Illumination Model  
-빛과 물체와 시점간의 연관만 고려하여 계산하는 모델
+빛, 물체, 시점간의 연관만 고려하여 계산하는 모델  
+연산속도가 빨라서, 실시간 렌더링 가능 but 그림자도 없다.  
+
+*Light Intensity Function  
