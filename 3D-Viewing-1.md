@@ -15,7 +15,8 @@ Model Transformation + Lighting + Viewing Transformation  + Projection Transform
 모든 변환을 TRS로 표현하여 일관적인 변환  
 
 #Viewing Transformation
-시점을 정의하고, 시점에 맞게 좌표계를 변환한다. 
+정의된 시점에 맞게 좌표계를 변환한다.  
+일반적으로 시점 정의는 Model Transformation하는 즈음에 처리하는 듯 하다.  
 
 ### 시점 정의(중요)
 1. Eye Position(눈의 위치, 초점) 설정
@@ -35,3 +36,12 @@ Model Transformation + Lighting + Viewing Transformation  + Projection Transform
 이것은 Projection Transformation의 계산을 간단히 하기위해 필요한 좌표계이다.  
 따라서 Viewing Transformation도 Projection에 포함시키는 책도 많이 있다.  
 
+# Lighting
+빛과 물체의 반응을 계산
+ 
+### cf. Shading
+쉐이딩 : 씬을 구성하는 여러 요소들로부터 실제 화면에 출력되는 각 픽셀의 색을 결정한다.   
+쉐이딩은 Scan Conversion에서 처리한다.
+
+### Illumination Model
+어떻게 빛이 물체와 상호작용하는지를 출력하는 것
